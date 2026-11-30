@@ -112,6 +112,7 @@ spacing = "quasi-proportional"
 serifs = "sans"
 noCvSs = true
 exportGlyphNames = false
+noLigation = true
 
 [buildPlans.IosevieProp.variants.design]
 one = "base"
