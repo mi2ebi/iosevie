@@ -15,6 +15,7 @@ seven = "bend-serifless"
 nine = "closed-contour"
 zero = "tall-slashed"
 capital-g = "toothless-corner-serifless-hooked"
+capital-j = "descending-flat-hook-serifed"
 capital-k = "symmetric-connected-serifless"
 capital-q = "detached-tailed"
 a = "double-storey-tailed"
@@ -100,6 +101,117 @@ menu = "upright"
 css = "normal"
 
 [buildPlans.Iosevie.slopes.Italic]
+angle = 9.4
+shape = "italic"
+menu = "italic"
+css = "italic"
+
+[buildPlans.IosevieProp]
+family = "iosevie prop"
+spacing = "quasi-proportional"
+serifs = "sans"
+noCvSs = true
+exportGlyphNames = false
+
+[buildPlans.IosevieProp.variants.design]
+one = "base"
+four = "closed-serifless"
+five = "upright-flat-serifless"
+six = "closed-contour"
+seven = "bend-serifless"
+nine = "closed-contour"
+zero = "tall-slashed"
+capital-g = "toothless-corner-serifless-hooked"
+capital-j = "descending-flat-hook-serifed"
+capital-k = "symmetric-connected-serifless"
+capital-q = "detached-tailed"
+capital-w = "straight-almost-flat-top-serifless"
+a = "double-storey-tailed"
+b = "toothless-corner-serifless"
+f = "flat-hook-serifless-crossbar-at-x-height"
+g = "double-storey"
+i = "serifless"
+j = "flat-hook-serifless"
+k = "symmetric-connected-serifless"
+l = "flat-tailed"
+q = "earless-corner-straight-serifless"
+r = "compact-serifless"
+t = "flat-hook"
+w = "straight-almost-flat-top-serifless"
+y = "straight-turn-serifless"
+capital-eszet = "rounded-serifless"
+long-s = "flat-hook-middle-serifed-xh"
+eszet = "longs-s-lig-middle-serifed-xh"
+lower-gamma = "casual-serifed"
+lower-zeta = "diagonal-tail"
+lower-iota = "flat-tailed"
+lower-kappa = "symmetric-connected-serifless"
+lower-lambda = "tailed-turn"
+lower-nu = "casual-serifed"
+lower-xi = "flat-top-diagonal-tail"
+lower-final-sigma = "diagonal-tail"
+lower-chi = "semi-chancery-straight-serifless"
+cyrl-a = "double-storey-tailed"
+cyrl-capital-u = "straight-turn-serifless"
+cyrl-u = "straight-turn-serifless"
+cyrl-ef = "split-serifless"
+brace = "curly-flat-boundary"
+guillemet = "straight"
+number-sign = "slanted"
+at = "fourfold-solid-inner"
+dollar = "slanted-through"
+cent = "slanted-through"
+percent = "rings-continuous-slash"
+question = "corner"
+micro-sign = "tailed-serifless"
+
+[buildPlans.IosevieProp.variants.italic]
+a = "single-storey-earless-corner-tailed"
+f = "flat-hook-extended-crossbar-at-x-height"
+g = "single-storey-earless-corner"
+i = "serifless"
+j = "diagonal-tailed-serifless"
+k = "symmetric-connected-serifless"
+l = "diagonal-tailed"
+q = "earless-corner-straight-serifless"
+t = "diagonal-tailed"
+x = "semi-chancery-straight-serifless"
+long-s = "flat-hook-descending-middle-serifed-xh"
+eszet = "longs-s-lig-descending-middle-serifed-xh"
+lower-iota = "diagonal-tailed"
+lower-pi = "diagonal-tailed"
+lower-tau = "diagonal-tailed"
+lower-chi = "semi-chancery-straight-serifless"
+cyrl-a = "single-storey-earless-corner-tailed"
+cyrl-ve = "cursive"
+cyrl-el = "tailed"
+cyrl-en = "tailed-serifless"
+cyrl-che = "tailed"
+cyrl-yeri = "cursive"
+cyrl-yery = "cursive-tailed"
+
+[buildPlans.IosevieProp.weights.Regular]
+shape = 400
+menu = 400
+css = 400
+
+[buildPlans.IosevieProp.weights.Bold]
+shape = 700
+menu = 700
+css = 700
+
+[buildPlans.IosevieProp.widths.Normal]
+shape = 600
+menu = 5
+css = "normal"
+
+[buildPlans.IosevieProp.slopes.Upright]
+angle = 0
+shape = "upright"
+menu = "upright"
+css = "normal"
+
+[buildPlans.IosevieProp.slopes.Italic]
 angle = 9.4
 shape = "italic"
 menu = "italic"
